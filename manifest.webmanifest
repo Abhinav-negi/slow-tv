@@ -1,0 +1,16 @@
+{
+  "name": "Slow TV",
+  "short_name": "Slow TV",
+  "description": "Watch several shows side by side, slowly, stopping at story breaks instead of cliffhangers.",
+  "start_url": "./#/watch",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0f0e13",
+  "theme_color": "#0f0e13",
+  "icons": [
+    { "src": "icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" },
+    { "src": "icons/icon.svg", "sizes": "any", "type": "image/svg+xml" }
+  ]
+}
