@@ -4,7 +4,9 @@ A small iPhone web app for watching several shows side by side at a slow pace:
 it stops at natural story breaks instead of cliffhangers, rests between seasons the way the original audience did,
 and keeps series watching to a weekly budget (5 hours by default).
 
-**Open it:** https://abhinav-negi.github.io/slow-tv/
+**▶ Open it now: [abhinav-negi.github.io/slow-tv](https://abhinav-negi.github.io/slow-tv/)**
+
+<img src="docs/watch-now.png" alt="Watch now screen" width="260"> &nbsp; <img src="docs/lineup.png" alt="Lineup screen" width="260">
 
 ## Install on iPhone
 1. Open the link above in **Safari**.
